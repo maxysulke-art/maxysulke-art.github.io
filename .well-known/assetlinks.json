@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.maxysulke_art.promptvault",
+    "sha256_cert_fingerprints": ["0C:CA:85:A4:DC:3D:DB:27:8A:DF:77:C5:EF:A7:22:55:DF:2C:D4:31:47:D4:2E:09:09:C6:85:14:C7:22:9C:EB"]
+  }
+}]
